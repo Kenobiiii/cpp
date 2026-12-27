@@ -10,7 +10,7 @@ Nota: 100/100
 ## Tecnologías
 
 - C++98
-- Compilación con `g++` o `clang++`, con `-Wall -Wextra -Werror`
+- Compilación con `c++` y `-Wall -Wextra -Werror`
 - Un `Makefile` por ejercicio
 
 [Módulos](#es-modulos) · [Inicio rápido](#es-inicio) · [Conceptos nuevos](#es-conceptos) · [Estructura](#es-estructura)
@@ -34,7 +34,7 @@ Nota: 100/100
 <a id="es-inicio"></a>
 ## Inicio rápido
 
-Hace falta un compilador de C++ (`g++` o `clang++`) y `make`. Cada ejercicio se compila por separado desde su carpeta.
+Hacen falta `make` y un compilador de C++. Cada ejercicio se compila por separado desde su carpeta. Con GCC, el CPP01/ex06 no compila por un aviso que `-Werror` convierte en error; con Clang sí: `make CC=clang++`.
 
 ```bash
 git clone https://github.com/Kenobiiii/cpp.git && cd cpp
@@ -59,7 +59,7 @@ SHHHHH DAMNIT
 Otro ejemplo, la calculadora en notación polaca inversa del CPP09:
 
 ```bash
-cd CPP09/ex01 && make && ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
+cd ../../CPP09/ex01 && make && ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
 ```
 
 ```console
@@ -102,7 +102,7 @@ class GradeTooHighException : public std::exception {
 template <typename T> class Array {
 ```
 
-**La STL.** Los dos últimos módulos usan los contenedores y algoritmos que ya trae la biblioteca estándar (`vector`, `list`, `map`, `stack`). El CPP09 cierra con PmergeMe, que ordena con el algoritmo de Ford y Johnson apoyándose en la secuencia de Jacobsthal.
+**La STL.** Los dos últimos módulos usan los contenedores y algoritmos que ya trae la biblioteca estándar (`vector`, `list`, `deque`, `map`, `stack`). El CPP09 cierra con PmergeMe, que ordena con el algoritmo de Ford y Johnson apoyándose en la secuencia de Jacobsthal.
 
 <a id="es-estructura"></a>
 ## Estructura
@@ -124,7 +124,7 @@ Grade: 100/100
 ## Technologies
 
 - C++98
-- Built with `g++` or `clang++`, using `-Wall -Wextra -Werror`
+- Built with `c++` and `-Wall -Wextra -Werror`
 - One `Makefile` per exercise
 
 [Modules](#en-modules) · [Quick start](#en-quick) · [New concepts](#en-concepts) · [Structure](#en-structure)
@@ -148,7 +148,7 @@ Grade: 100/100
 <a id="en-quick"></a>
 ## Quick start
 
-You need a C++ compiler (`g++` or `clang++`) and `make`. Each exercise is built on its own from its folder.
+You need `make` and a C++ compiler. Each exercise is built on its own from its folder. With GCC, CPP01/ex06 does not build because of a warning that `-Werror` turns into an error; with Clang it does: `make CC=clang++`.
 
 ```bash
 git clone https://github.com/Kenobiiii/cpp.git && cd cpp
@@ -173,7 +173,7 @@ SHHHHH DAMNIT
 Another example, the reverse Polish notation calculator from CPP09:
 
 ```bash
-cd CPP09/ex01 && make && ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
+cd ../../CPP09/ex01 && make && ./RPN "8 9 * 9 - 9 - 9 - 4 - 1 +"
 ```
 
 ```console
@@ -216,7 +216,7 @@ class GradeTooHighException : public std::exception {
 template <typename T> class Array {
 ```
 
-**The STL.** The last two modules use the containers and algorithms that the standard library already provides (`vector`, `list`, `map`, `stack`). CPP09 closes with PmergeMe, which sorts with the Ford and Johnson algorithm, relying on the Jacobsthal sequence.
+**The STL.** The last two modules use the containers and algorithms that the standard library already provides (`vector`, `list`, `deque`, `map`, `stack`). CPP09 closes with PmergeMe, which sorts with the Ford and Johnson algorithm, relying on the Jacobsthal sequence.
 
 <a id="en-structure"></a>
 ## Structure
